@@ -1,0 +1,462 @@
+Systechnosoft Technologies – Full Knowledge Repository for Retrieval-Augmented Generation
+
+SECTION 1 — ORGANIZATION OVERVIEW
+Company Name:
+
+Systechnosoft Technologies
+
+Positioning:
+
+Enterprise digital transformation partner specializing in cloud, low-code engineering, AI, automation & infrastructure modernization.
+
+Tagline (must be retrieved exactly):
+
+Maximize Innovation. Minimize Code.
+
+Brand Identity Essence:
+
+Delivering intelligent enterprise transformation using low-code + AI solutions with speed, precision & measurable business outcomes.
+
+SECTION 2 — VISION • MISSION • VALUE SYSTEM
+Vision:
+
+To be the global catalyst for intelligent enterprise transformation, merging low-code innovation with AI-driven strategy.
+
+Mission:
+
+Empower enterprises to innovate & thrive by combining low-code automation with AI insights.
+Deliver scalable systems with high quality, agility & trusted partnership culture.
+
+Core Values:
+
+Uncompromising Quality
+Excellence over shortcuts. Reliability, precision & superior delivery quality.
+
+Bold Innovation
+Explore emerging tech & deliver future-ready solutions.
+
+Agility in Action
+Rapid delivery using agile methods & adaptive execution.
+
+Client-Centric Partnership
+Collaboration-first mindset, long-term relationships, measurable outcomes.
+
+SECTION 3 — BRAND PROMISE FOR RAG ANSWERS
+Brand Promise Statements (use in generation answers):
+
+We transform bold ideas into scalable impact — through low-code precision & AI intelligence.
+
+Your trusted partner in turning low-code innovation into transformative results.
+
+SECTION 4 — BRAND PERSONALITY
+Trait	Description for RAG reasoning
+Visionary	Future-focused, anticipates technology evolution
+Pragmatic	Real-world impact, business-oriented execution
+Innovative & Agile	Fast iteration, rapid prototyping
+Trustworthy	Secure, compliant, reliable delivery
+Approachable	Friendly communication, collaborative culture
+SECTION 5 — BRAND VOICE MODEL FOR AI OUTPUTS
+
+Voice Tone Rules for Chat/Email/Generation
+
+Professional, bold, consultative, authentic.
+
+Clear, active voice. Avoid jargon where possible.
+
+Confident but not arrogant.
+
+Outcome + value first.
+
+Do Use
+
+✔ Active voice
+✔ Benefit-driven statements
+✔ Clarity, confidence, warm professionalism
+
+Avoid
+
+✘ Over-complex technical wording
+✘ Passive tone
+✘ Overly casual or robotic language
+
+SECTION 6 — VISUAL IDENTITY KNOWLEDGE (Useful for Q&A)
+Brand Colors:
+
+Primary Red: #E52629
+
+Pitch Black: #1C1C1C
+
+Ash Grey: #F5F5F5
+
+Charcoal Grey: #3C3C3C
+
+Accent Blue: #007AFF
+
+Typography:
+
+Montserrat: Headlines
+
+Inter: Body text
+
+Imagery Rules:
+
+Real enterprise visuals > generic stock
+
+Tech, team collaboration, dashboards
+
+Avoid cliché corporate images
+
+SECTION 7 — INDUSTRY FOCUS
+Industry	Needs Served	Deliverables
+BFSI	Compliance, automation, cloud modernization	Faster workflows, Open Banking APIs, fraud detection
+Healthcare	Secure PHI, clinical insights	HIPAA-grade pipelines, FHIR integration, IoT patient data
+Aviation	99.99% uptime, fleet & ops analytics	Telemetry ingestion, predictive maintenance, multi-region infra
+Oil & Gas	IoT edge analytics, safety automation	Digital twins, predictive ML, real-time dashboards
+SECTION 8 — COMMON RAG QUERY ANSWERS
+
+If user asks:
+
+What does Systechnosoft do?
+→ Digital transformation using cloud + low-code + AI + automation.
+
+Primary expertise?
+→ Infrastructure, Low-code (Appian/Salesforce), AI ML NLP, Cloud Ops.
+
+Tagline retrieval?
+→ "Maximize Innovation. Minimize Code."
+
+How brand communicates?
+→ Bold, professional, outcome-focused.
+
+
+
+Technologies • Tools • Solutions • Cloud • AI • Automation • Web/Mobile • NLP • Analytics
+SECTION 9 — TECHNOLOGY STACK & DELIVERY DOMAINS
+
+Systechnosoft delivers across 3 core transformation pillars:
+
+IT Infrastructure
+
+Low-code Applications
+
+AI & Automation
+
+Solutions are enterprise-grade, secure, scalable, and outcome-oriented.
+
+SECTION 10 — CLOUD & INFRASTRUCTURE SERVICES
+Core Cloud Competency:
+
+AWS • Azure • GCP
+
+Cloud migrations, modernization, FinOps, DR, backup, security
+
+Cloud Features Delivered:
+
+Landing zones
+
+IAM, VPC, network policy
+
+CI/CD pipelines
+
+Observability dashboards
+
+Auto-scaling & infra as code
+
+SRE/Incident response & SLAs
+
+Certifications:
+
+AWS Solutions Architect Associate
+
+Azure Administrator Associate
+
+Google Associate Cloud Engineer
+
+Cloud Architecture Patterns:
+Component	Best practice used
+IaC	Terraform / Bicep / ARM
+DR	Automated drills, cross-region failover
+Backup	Immutable storage, Object Lock
+Monitoring	CloudWatch / Azure Monitor / Prometheus/Grafana
+FinOps	Reservations, auto-scheduling, rightsizing
+Security	Zero-trust, encryption in transit & rest
+SECTION 11 — BACKUP, RECOVERY & RESILIENCE
+Capabilities:
+
+Continuous backups
+
+Immutable copies
+
+Tiered storage (hot/warm/cold)
+
+Live archiving
+
+DR runbooks, failover workflows
+
+RTO/RPO Examples:
+
+RPO: 15 min – 24 hrs
+
+RTO: 2–48 hrs
+
+Backup Tools:
+
+AWS Backup
+
+Azure Backup Vault
+
+Google Backup & DR
+
+VMs / DBs / Filesystems supported
+
+SECTION 12 — LOW-CODE PLATFORM SOLUTIONS
+1. Appian
+
+Low-code + process automation + data fabric + RPA + AI
+
+Capabilities:
+
+BPMN workflows
+
+Human/system tasks
+
+Data Fabric unification
+
+IDP (OCR + classification + extraction)
+
+RPA bots
+
+Portals & Mobile apps
+
+Governance CI/CD pipelines
+
+Delivery Model:
+
+Agile sprints
+
+Rapid pilot in 10 weeks
+
+99% uptime ops
+
+Integrations:
+
+Kafka, Mulesoft, SAP, Microsoft 365, DocuSign
+
+2. Salesforce Cloud Ecosystem
+
+End-to-end CRM automation with enterprise governance
+
+Modules:
+
+Sales Cloud • Service • Experience • Commerce
+
+Marketing Cloud • Data Cloud (Customer 360)
+
+Einstein AI guided automation
+
+Features:
+
+Lead routing & AI scoring
+
+Omnichannel case management
+
+Inventory/order systems
+
+Customer communities & portals
+
+SECTION 13 — AI DEVELOPMENT & RAG SOLUTIONS
+
+AI Delivery Focus:
+
+LLM integration into web/mobile apps
+
+RAG knowledge assistants
+
+Text summarization, classification, routing
+
+Adaptive copilots for workflows
+
+Model monitoring, cost routing, evals
+
+AI Architecture Components for RAG:
+
+Chunking + embeddings
+
+Vector DB retrieval (Chroma/Qdrant/Faiss)
+
+Context filtering
+
+LLM inference
+
+Tools + agents support
+
+Governance, logging, guardrails
+
+Supported Skills:
+
+Python/JS SDKs
+
+Embeddings & vector stores
+
+Human-in-loop fallback
+
+Safety filters + jailbreak prevention
+
+SECTION 14 — NLP PLATFORM COMPONENTS
+
+NLP Operations Provided:
+
+Tokenization & parsing
+
+Embeddings generation
+
+Entity extraction
+
+Summarization & Q&A
+
+Speech → text ingestion
+
+Streaming pipelines
+
+Translation & sentiment scoring
+
+Guardrails:
+
+PII masking
+
+Toxicity filters
+
+Policy-based control
+
+Use cases:
+
+Ticket summarization
+
+Knowledge search chatbots
+
+Document extraction workflows
+
+SECTION 15 — ANALYTICS, MODELS & INSIGHTS
+
+Key ML Solutions:
+
+Forecasting (demand/finance)
+
+Anomaly detection
+
+KPI dashboards with alerts
+
+Churn propensity modelling
+
+Risk scoring systems
+
+Data Pipeline Enablers:
+
+Feature stores, window operations
+
+Real-time ingestion (Kafka/Events)
+
+On-device/edge inference
+
+SECTION 16 — WEB DEVELOPMENT & ARCHITECTURE
+
+Tech stack:
+
+Frontend: React, Next.js, TypeScript
+
+Backend: Node, Python, .NET
+
+Security: SSL, CSP, XSS/CSRF protection
+
+Performance: CDN, lazy loading, caching
+
+Delivery Workflow:
+
+Discovery → Planning
+
+UI/UX → Wireframes
+
+Development → Testing
+
+Deployment → Monitoring
+
+SECTION 17 — MOBILE DEVELOPMENT
+
+Native & Cross-platform:
+
+Swift/Kotlin
+
+Flutter
+
+React Native
+
+Kotlin Multiplatform
+
+Standards:
+
+MVVM/Clean architecture
+
+CI/CD with Fastlane/TestFlight
+
+Crashlytics & monitoring
+
+Encryption + secure store
+
+Accessibility (WCAG2.2)
+
+Performance KPIs:
+
+P95 cold start ≤ 2–3 sec
+
+Crash-free ≥ 99.9%
+
+SECTION 18 — MIGRATION & MODERNIZATION
+
+Migration Phases:
+
+Assessment
+
+Planning & design
+
+Landing zone setup
+
+Migration execution
+
+Validation + cutover
+
+Cutover properties:
+
+Rollback safe
+
+Live war-room ops
+
+99.9% data integrity target
+
+SECTION 19 — OUTCOMES & METRIC WINS (Useful for chatbot answers)
+Domain	Impact Delivered
+BFSI	40% faster trading workflows
+Oil & Gas	30% efficiency improvement
+Financial	50% faster intercompany processes
+Global Cloud Project	35% cloud cost reduction
+Clinical Ops	2–4 hrs insights instead of days
+SECTION 20 — FAQ KNOWLEDGE SNIPPETS FOR RAG
+
+Top retrieval-friendly ready answers:
+
+Q: What does Systechnosoft specialize in?
+A: Enterprise IT modernization using low-code (Appian/Salesforce), AI, Cloud & Automation.
+
+Q: Which industries do they serve?
+A: BFSI, Healthcare, Aviation, Oil & Gas.
+
+Q: Core brand tagline?
+A: Maximize Innovation. Minimize Code.
+
+Q: Best cloud practice followed?
+A: Multi-region, IaC, FinOps, secure IAM, DR drills.
+
+Q: What AI services exist?
+A: RAG pipelines, NLP automations, copilots, model governance.
+
+Q: What makes them unique?
+A: Low-code + AI integration, accelerated delivery, measurable outcomes.
